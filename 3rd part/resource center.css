@@ -1,0 +1,426 @@
+/*Theme colors & fonts*/
+:root {
+  --green: #1f8a3e;
+  --brown: #4e2e1a;
+  --white: #ffffff;
+
+  --bg: var(--white);
+  --text: var(--brown);
+  --card-bg: #fff;
+  --accent: var(--green);
+  --header-bg: var(--green);
+  --header-text: var(--white);
+  --headersub-text: var(--brown);
+  --card-border: var(--green);
+  --sectiontitle:var(--brown);
+  --navactivecolor:var(--brown);
+}
+.header {
+    background: var(--header-bg);
+    color: var(--header-text);
+    padding: 28px 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+/* Brand / title in header */
+.header-brand {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Nav links */
+.nav-link {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--header-text);
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+              transform 0.15s ease;
+}
+
+/* Hover state */
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Active/current page */
+.nav-link-active {
+  background: var(--navactivecolor);
+  color: #ffffff;
+  border-color: var(--navactivecolor);
+}
+
+/* Make sure active link still looks good on hover */
+.nav-link-active:hover {
+  background: #ffffff;
+  color: var(--accent);
+}
+
+/* Responsive: stack nav under brand on small screens */
+@media (max-width: 640px) {
+  .header-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .nav {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+    padding: 5px 9px;
+  }
+}
+
+/* Theme button */
+/* Sun-style toggle button */
+.theme-btn {
+    position: fixed;
+    right: 20px;
+    top: 60px;
+
+    width: 48px;
+    height: 48px;
+
+    background: #ffffff;
+    /* White circle so sun stands out */
+    color: #f4b400;
+    /* Google-Sun Yellow */
+    font-size: 26px;
+
+    border-radius: 50%;
+    border: 2px solid #e0e0e0;
+    /* thin border */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    z-index: 60;
+
+    transition: transform .25s ease, background .25s ease, color .25s ease;
+
+    padding-bottom: 2.5px;
+    padding-left: .9px;
+}
+
+.theme-btn:hover {
+    transform: scale(1.12);
+}
+
+.theme-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+body:has(#theme-toggle:checked) .header {
+    background: linear-gradient(135deg, #1a3a1a 0%, #2d5016 50%, #1a3a1a 100%);
+}
+
+body:has(#theme-toggle:checked) .nav-link-active {
+    background: var(--green);
+    border-color: var(--green);
+}
+body:has(#theme-toggle:checked) .theme-btn {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); 
+    border-color: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%) !important; 
+}
+
+@media (max-width:420px) {
+    .header {
+        font-size: 20px;
+        padding: 18px 12px;
+    }
+
+    .theme-btn {
+        right: 12px;
+        top: 40px;
+    }
+}
+
+
+.center-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { height:100%; font-family: "Segoe UI", sans-serif; }
+
+/* Background */
+body {
+  background: linear-gradient(135deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  color:var(--text-color);
+  overflow-x:hidden;
+}
+/* Dark Mode Working Fix */
+.theme-wrapper {
+    transition: background 0.6s ease, color 0.6s ease;
+}
+
+#theme-toggle:checked ~ .theme-wrapper {
+    background: #0a1f0f !important;   /* dark green */
+    color: #e0f0e0 !important;
+}
+
+/* Make cards and text adapt */
+#theme-toggle:checked ~ .theme-wrapper .main-card,
+#theme-toggle:checked ~ .theme-wrapper .side-card,
+#theme-toggle:checked ~ .theme-wrapper .resource {
+    background: #1a3a2a !important;
+    color: #e0f0e0 !important;
+    border-color: #2d5f3f !important;
+}
+
+#theme-toggle:checked ~ .theme-wrapper * {
+    color: #e0f0e0 !important;
+}
+
+
+.theme-toggle-btn {
+    position: fixed;
+    top: 2rem;
+    right: 2rem;
+    width: 70px;
+    height: 70px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: var(--card-bg);
+    border-radius: 50%;
+    border: 3px solid var(--accent-green);
+    cursor:pointer;
+    z-index:999;
+    box-shadow:0 10px 30px var(--shadow);
+}
+
+/*Animation leaf*/
+.leaf {
+            z-index: -10;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        .leaf div {
+            position: absolute;
+            font-size: 30px;
+        }
+        
+        .leaf div:nth-child(1) {
+            left: 10%;
+            animation: fall 4.5s linear infinite;
+        }
+        
+        .leaf div:nth-child(2) {
+            left: 30%;
+            animation: fall 4.5s linear infinite;
+            animation-delay: 1s;
+        }
+        
+        .leaf div:nth-child(3) {
+            left: 50%;
+            animation: fall 4.5s linear infinite;
+            animation-delay: 2s;
+        }
+        
+        .leaf div:nth-child(4) {
+            left: 70%;
+            animation: fall 4.5s linear infinite;
+            animation-delay: 3s;
+        }
+        
+        .leaf div:nth-child(5) {
+            left: 90%;
+            animation: fall 4.5s linear infinite;
+            animation-delay: 0.5s;
+        }
+        
+        @keyframes fall {
+            0% {
+                top: -10%;
+                transform: rotate(0deg);
+            }
+            100% {
+                top: 110%;
+                transform: rotate(360deg);
+            }
+        }
+
+
+
+/*Layout & Content Styling*/
+.container { max-width:1100px; margin:3rem auto; padding:1.5rem; position:relative; z-index:10; }
+
+.page-header {
+  background: linear-gradient(90deg,#117411e6,#4a8f5ee6);
+  color:white;
+  padding:1.8rem;
+  border-radius:18px;
+  margin-bottom:1.5rem;
+  box-shadow:0 8px 30px var(--shadow);
+}
+
+.title { font-size:2rem; font-weight:900; }
+.subtitle { font-size:.95rem; color:#062; margin-top:5px; }
+
+.cards {
+  display:grid;
+  grid-template-columns: 1fr 350px;
+  gap:1.3rem;
+}
+
+.main-card, .side-card {
+  background:white;
+  padding:1.4rem;
+  border-radius:16px;
+  box-shadow:0 8px 25px var(--shadow);
+}
+
+.side-card p,
+.side-card ul {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.side-card ul li {
+  list-style-position: inside;
+}
+
+
+.resource-list { display:grid; gap:1rem; margin-top:1rem; }
+.resource { padding:1rem; background:#fff; border:1px solid #e2f2e2; border-radius:10px; }
+.resource h3 { color:var(--secondary-green); margin-bottom:.2rem; }
+
+.download-btn {
+  display:inline-block;
+  margin-top:.6rem;
+  padding:.7rem 1rem;
+  background:var(--accent-green);
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:10px;
+}
+
+/* Universal hover color (light green) */
+:root {
+    --hover-green: #7bc96f;   /* Light green */
+}
+
+/* ⭐ Hover for resource boxes */
+.resource:hover {
+    background: var(--hover-green) !important;
+    border-color: var(--hover-green) !important;
+    color: #ffffff !important;
+    transition: 0.3s ease-in-out;
+}
+
+.resource:hover h3,
+.resource:hover small,
+.resource:hover p {
+    color: #ffffff !important;
+}
+/* ----------------------------------
+   LIGHT MODE HOVER
+---------------------------------- */
+.resource:hover,
+.side-card:hover {
+    background: #7bc96f !important;  /* light green */
+    color: #ffffff !important;
+    border-color: #7bc96f !important;
+    transition: 0.3s ease-in-out;
+}
+
+.resource:hover h3,
+.resource:hover small,
+.resource:hover p,
+.side-card:hover h3,
+.side-card:hover p,
+.side-card:hover ul li,
+.side-card:hover strong {
+    color: #ffffff !important;
+}
+
+
+/* ----------------------------------
+   DARK MODE HOVER (stronger selector)
+---------------------------------- */
+#theme-toggle:checked ~ .theme-wrapper .resource:hover,
+#theme-toggle:checked ~ .theme-wrapper .side-card:hover {
+    background: #7bc96f !important;   /* same hover color */
+    color: #ffffff !important;
+    border-color: #7bc96f !important;
+}
+
+#theme-toggle:checked ~ .theme-wrapper .resource:hover h3,
+#theme-toggle:checked ~ .theme-wrapper .resource:hover small,
+#theme-toggle:checked ~ .theme-wrapper .resource:hover p,
+#theme-toggle:checked ~ .theme-wrapper .side-card:hover h3,
+#theme-toggle:checked ~ .theme-wrapper .side-card:hover p,
+#theme-toggle:checked ~ .theme-wrapper .side-card:hover ul li,
+#theme-toggle:checked ~ .theme-wrapper .side-card:hover strong {
+    color: #ffffff !important;
+}
+
+
+/* ⭐ Hover for second big box (side-card) */
+.side-card:hover {
+    background: var(--hover-green) !important;
+    border-color: var(--hover-green) !important;
+    color: #ffffff !important;
+    transition: 0.3s ease-in-out;
+}
+
+.side-card:hover h3,
+.side-card:hover p,
+.side-card:hover ul li,
+.side-card:hover strong {
+    color: #ffffff !important;
+}
+
+
+
+.divider { margin:1rem 0; border:none; border-top:1px solid #e3e3e3; }
+
+footer { text-align:center; margin-top:1rem; font-size:.9rem; color:#555; }
+
+/* Responsive */
+@media(max-width:900px){
+  .cards { grid-template-columns:1fr; }
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Community News</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Community News.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🌱</text></svg>">
+</head>
+<body>
+    <input id="theme-toggle" type="checkbox" hidden>
+    <label for="theme-toggle" class="theme-btn">🌱</label>
+    
+   <header class="header">
+      <div class="header-main">
+        <div class="header-brand">
+          GREEN HUB — News
+        </div>
+
+        <nav class="nav">
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0098%20IICT%20Project/IICT%20Project/Welcome%20Page%20HTML.html" class="nav-link">Home</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0098%20IICT%20Project/IICT%20Project/Community%20News.html" class="nav-link nav-link-active">News</a>
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0078%20IICT%20Project/events.html" class="nav-link">Events</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0078%20IICT%20Project/directory.html" class="nav-link">Directories</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0057_IICT%20Project/resource%20center.html" class="nav-link">Resources</a>
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0057_IICT%20Project/contact%20&%20feedback.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+    
+    <div class="name">
+        <h1>Community News</h1>
+        <p class="hero">Stay updated with the latest happenings in our community</p>
+    </div>
+
+    <!-- Auto-Sliding Image Carousel -->
+    <input type="radio" name="carousel" id="slide1" class="carousel-input" checked>
+    <input type="radio" name="carousel" id="slide2" class="carousel-input">
+    <input type="radio" name="carousel" id="slide3" class="carousel-input">
+    <input type="radio" name="carousel" id="slide4" class="carousel-input">
+
+    <div class="carousel-wrapper">
+        <div class="carousel-container">
+            <div class="carousel-track">
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1200&h=800&fit=crop" alt="Community Garden">
+                    <div class="carousel-caption">
+                        <h3>Community Garden Initiative</h3>
+                        <p>Growing together, sustaining our future</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=1200&h=800&fit=crop" alt="Community Event">
+                    <div class="carousel-caption">
+                        <h3>Annual Green Festival 2024</h3>
+                        <p>Celebrating sustainability and community spirit</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=1200&h=800&fit=crop" alt="Tree Planting">
+                    <div class="carousel-caption">
+                        <h3>Tree Planting Drive</h3>
+                        <p>1000 trees planted for a greener tomorrow</p>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1200&h=800&fit=crop" alt="Eco Workshop">
+                    <div class="carousel-caption">
+                        <h3>Sustainability Workshop</h3>
+                        <p>Learn eco-friendly practices for daily life</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Dot Navigation -->
+            <div class="carousel-dots">
+                <label for="slide1" class="carousel-dot"></label>
+                <label for="slide2" class="carousel-dot"></label>
+                <label for="slide3" class="carousel-dot"></label>
+                <label for="slide4" class="carousel-dot"></label>
+            </div>
+        </div>
+    </div>
+
+    <!-- CSS-Based News Accordion -->
+    <div class="accordion">
+        <h2 class="accordion-title">Latest News & Announcements</h2>
+
+        <div class="accordion-item">
+            <input type="radio" name="news" id="news1" class="accordion-input">
+            <label for="news1" class="accordion-label">
+                Green Hub Launches New Sustainability Platform
+            </label>
+            <div class="accordion-content">
+                <div class="news-meta">
+                    <span>📅 November 15, 2025</span>
+                    <span>✍️ Green Team</span>
+                    <span>🏷️ Technology</span>
+                </div>
+                <div class="news-content">
+                    <p>We're excited to announce the launch of our innovative Green Hub platform! This digital space brings together community members passionate about environmental sustainability and green living.</p>
+                    <p>The platform features real-time environmental impact tracking, resource sharing for sustainable practices, community project collaboration tools, and an events calendar for eco-friendly activities. Members can now easily connect with like-minded individuals and make a collective impact on our environment.</p>
+                    <p>Our beta testing phase saw incredible engagement with over 500 active users providing valuable feedback. The platform now includes enhanced features such as carbon footprint calculators, community gardens mapping, and a marketplace for locally-sourced sustainable products.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="radio" name="news" id="news2" class="accordion-input">
+            <label for="news2" class="accordion-label">
+                Community Garden Project Exceeds Expectations
+            </label>
+            <div class="accordion-content">
+                <div class="news-meta">
+                    <span>📅 November 12, 2025</span>
+                    <span>✍️ Garden Committee</span>
+                    <span>🏷️ Environment</span>
+                </div>
+                <div class="news-content">
+                    <p>Our community garden initiative has blossomed beyond our wildest dreams! What started as a small project with 10 plots has now expanded to 75 thriving garden beds, a greenhouse, composting facility, and a beautiful gathering pavilion.</p>
+                    <p>Over 250 families are now actively participating in the garden, growing organic vegetables, herbs, and flowers. The surplus produce is donated weekly to local food banks, contributing over 2,000 pounds of fresh, healthy food to families in need.</p>
+                    <p>The garden has become more than just a place to grow food – it's a vibrant community hub where neighbors meet, children learn about nature, and friendships flourish. Weekly workshops cover topics from organic pest control to preserving harvests.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="radio" name="news" id="news3" class="accordion-input">
+            <label for="news3" class="accordion-label">
+                Zero Waste Challenge: 500 Households Participate
+            </label>
+            <div class="accordion-content">
+                <div class="news-meta">
+                    <span>📅 November 10, 2025</span>
+                    <span>✍️ Sustainability Council</span>
+                    <span>🏷️ Waste Reduction</span>
+                </div>
+                <div class="news-content">
+                    <p>Our month-long Zero Waste Challenge has concluded with remarkable results! Over 500 households committed to reducing their waste, and the collective impact has been extraordinary.</p>
+                    <p>Participants successfully diverted 15 tons of waste from landfills through composting, recycling, and conscious consumption. The average household reduced their weekly trash by 70%, proving that sustainable living is not only possible but practical.</p>
+                    <p>The challenge included weekly workshops on composting, upcycling, bulk shopping, and making household products from natural ingredients. Many participants reported that the habits they developed will continue long after the challenge ends.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="radio" name="news" id="news4" class="accordion-input">
+            <label for="news4" class="accordion-label">
+                Solar Panel Installation Program Expands
+            </label>
+            <div class="accordion-content">
+                <div class="news-meta">
+                    <span>📅 November 8, 2025</span>
+                    <span>✍️ Energy Team</span>
+                    <span>🏷️ Renewable Energy</span>
+                </div>
+                <div class="news-content">
+                    <p>Great news for community members interested in renewable energy! Our community solar program is expanding with new partnerships that make solar installation more affordable than ever.</p>
+                    <p>The program now offers group purchasing discounts, flexible financing options, and free energy audits. So far, 120 homes have installed solar panels through the program, generating over 500 kilowatts of clean energy and reducing carbon emissions by an estimated 400 tons annually.</p>
+                    <p>New incentives include battery storage options and community solar gardens for residents who cannot install panels on their own properties. Information sessions are held every Thursday evening at the Community Center.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <input type="radio" name="news" id="news5" class="accordion-input">
+            <label for="news5" class="accordion-label">
+                Youth Environmental Leadership Program Launch
+            </label>
+            <div class="accordion-content">
+                <div class="news-meta">
+                    <span>📅 November 5, 2025</span>
+                    <span>✍️ Education Committee</span>
+                    <span>🏷️ Youth Programs</span>
+                </div>
+                <div class="news-content">
+                    <p>We're thrilled to introduce our Youth Environmental Leadership Program, designed to empower the next generation of environmental stewards! This comprehensive program engages young people ages 12-18 in hands-on environmental projects and leadership development.</p>
+                    <p>Participants will lead community initiatives such as stream cleanups, native plant restoration, environmental education workshops, and advocacy campaigns. The program includes mentorship from environmental professionals, field trips to conservation sites, and opportunities to present findings at community meetings.</p>
+                    <p>The inaugural cohort of 30 youth leaders has already begun their journey, working on exciting projects including a school waste audit program and a community recycling education campaign. Applications for the spring cohort open December 1st.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="leaf">
+        <div><img src="resources/leaf.png" height="20px"></div>
+        <div><img src="resources/leaf.png" height="20px"></div>
+        <div><img src="resources/leaf.png" height="20px"></div>
+        <div><img src="resources/leaf.png" height="20px"></div>
+        <div><img src="resources/leaf.png" height="20px"></div>
+    </div>
+</body>
+</html>

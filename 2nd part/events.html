@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EcoConnect — Local Eco Events</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🌱</text></svg>">
+</head>
+
+<body>
+
+  <!-- THEME TOGGLE checkbox (no JS) -->
+  <input id="theme-toggle" type="checkbox" hidden>
+  <label for="theme-toggle" class="theme-btn">🌱</label>
+
+
+  <div class="page">
+    <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+      ↑
+    </button>
+    <header class="header">
+      <div class="header-main">
+        <div class="header-brand">
+          GREEN HUB — Local Eco Events
+        </div>
+
+        <nav class="nav">
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0098%20IICT%20Project/IICT%20Project/Welcome%20Page%20HTML.html" class="nav-link">Home</a>
+                    <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0098%20IICT%20Project/IICT%20Project/Community%20News.html" class="nav-link">News</a>
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0078%20IICT%20Project/events.html" class="nav-link nav-link-active">Events</a>
+ <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0078%20IICT%20Project/directory.html" class="nav-link">Directories</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0057_IICT%20Project/resource%20center.html" class="nav-link">Resources</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container fade-up">
+
+      <section>
+        <div style="display: flex; align-items: center;">
+          <span class="section-small-label" style="margin-right:10px;">Events Directory </span>
+          <h2 class="section-title">
+            Upcoming Eco Events
+          </h2>
+        </div>
+
+        <div class="grid">
+
+          <!-- Card 1: Recycling Drives -->
+          <article class="card fade-up">
+
+
+            <!-- PLACEHOLDER IMAGE: replace assets/events/event1.jpg with your image -->
+            <div class="imgwrap"><img
+                src="https://www.shutterstock.com/image-photo/environment-earth-day-hands-trees-260nw-1104875003.jpg"
+                alt="Recycling Drive — placeholder"></div>
+
+            <div class="card-body">
+              <div class="label">Recycling Drive</div>
+              <div class="card-title">Community Recycling & Cleanup</div>
+              <div class="card-desc">Join weekly neighborhood recycling and litter pickup to protect local waterways and
+                habitats.</div>
+              <div class="card-meta">
+                <p style="margin:0;"><b>Date:</b> 08 Mar 2026 </p>
+                <p style="margin:0;"><b>Location:</b> Riverside Park</p>
+              </div>
+              <button type="button" class="card-btn" onclick="openEvent('recycling')">
+                Details →
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Tree Plantation -->
+          <article class="card fade-up">
+            <!-- PLACEHOLDER IMAGE: replace assets/events/event2.jpg -->
+            <div class="imgwrap"><img
+                src="https://static.vecteezy.com/ti/photos-gratuite/t1/2445919-concept-of-save-the-world-save-the-environment-photo.jpg"
+                alt="Tree plantation — placeholder"></div>
+
+            <div class="card-body">
+              <div class="label">Tree Plantation</div>
+              <div class="card-title">Urban Tree Planting Campaign</div>
+              <div class="card-desc">Plant native trees to improve urban biodiversity, reduce heat islands, and
+                stabilize soils.</div>
+              <div class="card-meta">
+                <p style="margin:0;"><b>Date:</b> 21 Apr 2026 </p>
+                <p style="margin:0;"><b>Location:</b> Eastside Community Grounds</p>
+              </div>
+              <button type="button" class="card-btn" onclick="openEvent('tree-planting')">
+                Details →
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Renewable Energy Workshop -->
+          <article class="card fade-up">
+            <!-- PLACEHOLDER IMAGE: replace assets/events/event3.jpg -->
+            <div class="imgwrap"><img src="https://green.org/wp-content/uploads/2024/01/OIP-3-17.jpg"
+                alt="Renewable workshop — placeholder"></div>
+
+            <div class="card-body">
+              <div class="label">Workshop</div>
+              <div class="card-title">Renewable Energy Awareness</div>
+              <div class="card-desc">Learn solar basics, small-scale installation, and energy-saving practices for homes
+                and businesses.</div>
+              <div class="card-meta">
+                <p style="margin:0;"><b>Date:</b> 03 May 2026 </p>
+                <p style="margin:0;"><b>Location:</b> City Library Auditorium</p>
+              </div>
+              <button type="button" class="card-btn" onclick="openEvent('renew-energy')">
+                Details →
+              </button>
+            </div>
+          </article>
+          <!--  CARD 4  -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://one-more-tree.org/wp-content/uploads/2024/04/599323-870x563.jpg"
+                alt="placeholder"></div>
+            <div class="card-body">
+              <div class="label">Eco Awareness</div>
+              <div class="card-title">Community Green Talk</div>
+              <div class="card-desc">A local sustainability awareness session.</div>
+              <div class="card-meta">
+                <p style="margin:0;"><b>Date:</b> 10 June 2026 </p>
+                <p style="margin:0;"><b>Location:</b> Community Center Hall</p>
+              </div>
+              <button type="button" class="card-btn" onclick="openEvent('green-talk')">
+                Details →
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 5 -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img
+                src="https://i.ytimg.com/vi/jC45_3-egUo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDpKItvZzKw769zfTqVhf7t0imffQs.png"
+                alt="placeholder"></div>
+            <div class="card-body">
+              <div class="label">Workshop</div>
+              <div class="card-title">Eco Craft & Recycling</div>
+              <div class="card-desc">Kids and adults make useful items from recyclables.</div>
+              <div class="card-meta">
+                <p style="margin:0;"><b>Date:</b> 18 July 2026 </p>
+                <p style="margin:0;"><b>Location:</b> City Art Hall</p>
+              </div>
+              <button type="button" class="card-btn" onclick="openEvent('recycle')">
+                Details →
+              </button>
+            </div>
+          </article>
+
+          <!--  CARD 6 -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://grocycle.com/wp-content/uploads/2020/01/roof-garden-1024x512.jpg"
+                alt="placeholder"></div>
+            <div class="card-body">
+              <div class="label">Plantation</div>
+              <div class="card-title">Community Garden Build</div>
+              <div class="card-desc">Help create a small biodiversity garden.</div>
+              <div class="card-meta">
+                <p style="margin:0;"><b>Date:</b> 18 July 2026 </p>
+                <p style="margin:0;"><b>Location:</b> City Art Hall</p>
+              </div>
+              <button type="button" class="card-btn" onclick="openEvent('build-green')">
+                Details →
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    function openEvent(eventId) {
+      // Navigate to the combined details page with a query parameter
+      window.location.href = 'eventdetails.html?event=' + encodeURIComponent(eventId);
+    }
+  </script>
+</body>
+
+</html>

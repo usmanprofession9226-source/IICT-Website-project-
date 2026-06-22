@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EcoConnect — Eco Business Directory</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🌱</text></svg>">
+</head>
+
+<body>
+  <input id="theme-toggle" type="checkbox" hidden>
+  <label for="theme-toggle" class="theme-btn">🌱</label>
+
+  <div class="page">
+    <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">↑</button>
+    <header class="header">
+      <div class="header-main">
+        <div class="header-brand">
+          GREEN HUB — Bussiness Directory
+        </div>
+
+        <nav class="nav">
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0098%20IICT%20Project/IICT%20Project/Welcome%20Page%20HTML.html" class="nav-link ">Home</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0098%20IICT%20Project/IICT%20Project/Community%20News.html" class="nav-link">News</a>
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0078%20IICT%20Project/events.html" class="nav-link">Events</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0078%20IICT%20Project/directory.html" class="nav-link nav-link-active">Directories</a>
+          <a href="file:///C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0057_IICT%20Project/resource%20center.html" class="nav-link">Resources</a>
+          <a href="C:/Users/Usman/Videos/IICT%20FULL%20WEBSITE/25I-0057_IICT%20Project/contact%20&%20feedback.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container fade-up">
+      <section>
+        <div style="display:flex;align-items:center;">
+          <span class="section-small-label" style="margin:0 0 10px 10px;">Business Directory</span>
+          <h2 class="section-title" style="margin:0 0 10px 10px;">Local Eco Businesses</h2>
+        </div>
+
+        <div class="grid">
+
+          <!-- Green Harvest -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://greenharvest.com.au/cdn/shop/files/harvesting_seed.jpg?v=1726790710&width=800"></div>
+            <div class="card-body">
+              <div class="label">Organic Farm</div>
+              <div class="card-title">Green Harvest Organic Market</div>
+              <div class="card-desc">Local organic produce, farm-to-table suppliers supporting pollinators and soil health.</div>
+              <div class="card-meta"><p style="margin:0;"><b>Contact:</b> 0300-111222 </p></div>
+              <a href="bizzdetails.html?biz=greenharvest" class="card-btn">Details →</a>
+            </div>
+          </article>
+
+          <!-- Refill & Reuse -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://media.product.which.co.uk/prod/images/original/gm-c8d86a98-7c8d-43d0-8678-60a56bfcfbb0-asda-middletonrefill-2-copy.jpeg"></div>
+            <div class="card-body">
+              <div class="label">Zero-Waste</div>
+              <div class="card-title">Refill & Reuse Grocery</div>
+              <div class="card-desc">Bulk organic grains, refill stations, packaging-free household essentials.</div>
+              <div class="card-meta"><p style="margin:0;"><b>Contact:</b> 0311-222333 </p></div>
+              <a href="bizzdetails.html?biz=refill" class="card-btn">Details →</a>
+            </div>
+          </article>
+
+          <!-- SunBright Solar -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://cedarcreekenergy.com/wp-content/uploads/2024/08/iStock-1493305333-1080x675.jpg"></div>
+            <div class="card-body">
+              <div class="label">Solar</div>
+              <div class="card-title">SunBright Solar Installers</div>
+              <div class="card-desc">Residential & commercial solar panel installations with community financing.</div>
+              <div class="card-meta"><p style="margin:0;"><b>Contact:</b> 0322-444555 </p></div>
+              <a href="bizzdetails.html?biz=solar" class="card-btn">Details →</a>
+            </div>
+          </article>
+
+          <!-- SafeCycle -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://www.koscove.co.in/assets/images/blog/E%20Waste%20Collection%20Center.webp"></div>
+            <div class="card-body">
+              <div class="label">Recycling</div>
+              <div class="card-title">SafeCycle E-Waste Center</div>
+              <div class="card-desc">Responsible electronics recycling and parts reclamation; zero landfill policy.</div>
+              <div class="card-meta"><p style="margin:0;"><b>Contact:</b> 0345-667788 </p></div>
+              <a href="bizzdetails.html?biz=ewaste" class="card-btn">Details →</a>
+            </div>
+          </article>
+
+          <!-- BioThreads -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://ecoideaz.com/wp-content/uploads/2022/07/Sustainable-fashion-categories.jpg"></div>
+            <div class="card-body">
+              <div class="label">Clothing</div>
+              <div class="card-title">BioThreads Eco Apparel</div>
+              <div class="card-desc">Organic fabrics, fair-trade production, and recycling programs for garments.</div>
+              <div class="card-meta"><p style="margin:0;"><b>Contact:</b> 0308-998877 </p></div>
+              <a href="bizzdetails.html?biz=biothreads" class="card-btn">Details →</a>
+            </div>
+          </article>
+
+          <!-- Native Greens -->
+          <article class="card fade-up">
+            <div class="imgwrap"><img src="https://www.aboutamplex.com/wp-content/uploads/2025/03/hero-banner.jpg"></div>
+            <div class="card-body">
+              <div class="label">Nursery</div>
+              <div class="card-title">Native Greens Plant Nursery</div>
+              <div class="card-desc">Native plants and eco-friendly landscaping to support biodiversity.</div>
+              <div class="card-meta"><p style="margin:0;"><b>Contact:</b> 0302-334455 </p></div>
+              <a href="bizzdetails.html?biz=native" class="card-btn">Details →</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
